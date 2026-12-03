@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chen Wang (王晨) · Research</title>
+<meta name="description" content="Chen Wang studies reinforcement learning for language-model reasoning at Nankai University and Zhongguancun Academy. Publications, academic background, and contact.">
+<meta name="theme-color" content="#f8f9f5"><link rel="stylesheet" href="./assets/site.css"><script defer src="./assets/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="top wrap"><a class="brand" href="#about"><i class="brand-mark" aria-hidden="true"></i>Chen Wang</a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="./assets/Chen-Wang-CV.pdf">CV <small>PDF</small></a></nav></div></header>
+<main class="wrap layout" id="main"><aside aria-label="Researcher profile"><div class="profile">
+<figure class="identity"><img src="./assets/rule-90.png" width="836" height="456" alt="Rule 90 evolving from a single live cell into a triangular pattern"><figcaption>Rule 90 <span>Cellular automaton</span></figcaption></figure>
+<div class="profile-copy"><h1>Chen Wang <span lang="zh-CN">王晨</span></h1><p class="role">Ph.D. student in Software Engineering</p>
+<p class="affil">Nankai University<br>Zhongguancun Academy</p>
+<ul class="contacts"><li><a href="mailto:597358816@qq.com"><span aria-hidden="true">@</span>597358816@qq.com</a></li>
+<li><a href="https://scholar.google.com.hk/citations?user=QXH-GCAAAAAJ&amp;hl=zh-CN"><span aria-hidden="true">G</span>Google Scholar</a></li><li><a href="https://github.com/597358816"><span aria-hidden="true">&lt;/&gt;</span>GitHub</a></li></ul></div>
+</div></aside><div class="content"><section id="about" aria-labelledby="about-title"><h2 id="about-title">About me</h2>
+<p>I’m Chen Wang, a Ph.D. student in Software Engineering at <strong>Nankai University</strong>, jointly trained at <strong>Zhongguancun Academy</strong> in Beijing.</p>
+<p>I study how language models learn to reason through reinforcement learning. My work focuses on controlling exploration during post-training, using teacher models to guide individual reasoning steps, and shortening responses while preserving accuracy.</p>
+<p>Before my Ph.D., I studied computational complexity, cellular automata, and the periodic structure of matrices over finite fields.</p></section>
+<section id="research" aria-labelledby="research-title"><div class="section-head"><h2 id="research-title">Research</h2>
+<div class="filters" aria-label="Publications shown" hidden><button type="button" data-view="selected" aria-pressed="true">Selected <span>3</span></button><button type="button" data-view="all" aria-pressed="false">All <span>7</span></button></div></div>
+<div id="papers"><article class="paper featured">
+      <div class="teaser scope"><span>Mean Pass@1</span><div class="barrow">GRPO <b>51.60</b></div><i style="--width:73.71%"></i><div class="barrow">SCOPE-RL <b>54.84</b></div><i style="--width:78.34%"></i><small>Qwen2.5-Math-7B · 7 tasks</small></div>
+      <div class="paper-body"><p class="venue">NeurIPS 2026</p>
+      <h3><a href="https://arxiv.org/abs/2510.08141">SCOPE-RL: Stable and Quantitative Control of Policy Entropy in RL Post-Training</a></h3>
+      <p class="description">Successful rollouts sampled at an adaptive temperature help a model reach a target entropy level during reinforcement learning.</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2510.08141">Paper</a><a href="https://github.com/597358816/SCOPE-RL">Code</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>*, Zhaochun Li*, Jionghao Bai*, Hexuan Deng, Guanting Dong, Ge Lan, Yue Wang <small>(* equal contribution)</small></p></details></div></div>
+    </article><article class="paper featured">
+      <div class="teaser uec"><span>Geometry3K</span><strong>+37.9<em>%</em></strong><small>Relative accuracy gain<br>over GRPO</small></div>
+      <div class="paper-body"><p class="venue">Findings of ACL 2026</p>
+      <h3><a href="https://aclanthology.org/2026.findings-acl.828/">Targeted Exploration via Unified Entropy Control for Reinforcement Learning</a></h3>
+      <p class="description">Hard prompts trigger wider exploration. A stabilizer keeps that exploration productive as language and vision-language models learn to reason.</p>
+      <div class="paper-links"><a href="https://aclanthology.org/2026.findings-acl.828/">Paper</a><a href="https://github.com/597358816/UEC-RL">Code</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>, Lai Wei, Yanzhi Zhang, Chenyang Shao, Zedong Dan, Weiran Huang, Ge Lan, Yue Wang</p></details></div></div>
+    </article><article class="paper featured">
+      <div class="teaser distill"><span>Token weighting</span><div class="ratio"><i>π<sub>teacher</sub></i><i>π<sub>student</sub></i></div><small>Reverse importance ratio</small></div>
+      <div class="paper-body"><p class="venue">Preprint · 2026</p>
+      <h3><a href="https://arxiv.org/abs/2607.17247">Distilled Reinforcement Learning for LLM Post-training</a></h3>
+      <p class="description">A teacher model helps assign credit to individual tokens in successful responses. Submitted to ICLR 2027.</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2607.17247">Paper</a><a href="https://github.com/597358816/Distilled-RL">Code</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>, Zhaochun Li, Jionghao Bai, Yining Zhang, Hexuan Deng, Ge Lan, Yue Wang</p></details></div></div>
+    </article><article class="paper extra">
+
+      <div class="paper-body"><p class="venue">Preprint · 2026</p>
+      <h3><a href="https://arxiv.org/abs/2605.07316">Implicit Compression Regularization: Concise Reasoning via Internal Shorter Distributions in RL Post-Training</a></h3>
+      <p class="description">The shortest correct responses in each group guide the model toward more concise reasoning. Revision in progress: “Toward Understanding Reward–Length Correlation in LLM Reasoning Compression.”</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2605.07316">Paper</a><a href="https://github.com/597358816/ICR">Code</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>, Hexuan Deng, Yining Zhang, Yuchen Zhang, Jionghao Bai, Zhaochun Li, Ge Lan, Yue Wang</p></details></div></div>
+    </article><article class="paper extra">
+
+      <div class="paper-body"><p class="venue">Preprint · 2026</p>
+      <h3><a href="https://arxiv.org/abs/2601.12730">Distribution-Centric Policy Optimization Dominates Exploration-Exploitation Trade-off</a></h3>
+      <p class="description">Distribution-level regularization controls exploration while training on samples from the current policy.</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2601.12730">Paper</a><a href="https://github.com/597358816/DCPO">Code</a>
+      <details><summary>Authors</summary><p>Zhaochun Li*, <strong>Chen Wang</strong>*, Jionghao Bai*, Shisheng Cui, Ge Lan, Zhou Zhao, Yue Wang <small>(* equal contribution)</small></p></details></div></div>
+    </article><article class="paper extra">
+
+      <div class="paper-body"><p class="venue">SIAM Journal on Matrix Analysis and Applications · 2026</p>
+      <h3><a href="https://doi.org/10.1137/25M1779450">Determinants and Inverses of Banded Toeplitz Matrices over 𝔽ₚ Are Periodic</a></h3>
+      <p class="description">Over finite fields, the determinant repeats as the matrix grows, and the inverse has a repeating block structure.</p>
+      <div class="paper-links"><a href="https://doi.org/10.1137/25M1779450">Paper</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>, Chao Wang</p></details></div></div>
+    </article><article class="paper extra">
+
+      <div class="paper-body"><p class="venue">Applied Mathematics and Computation · 2025</p>
+      <h3><a href="https://doi.org/10.1016/j.amc.2024.129151">Two Graphs: Resolving the Periodic Reversibility of One-dimensional Finite Cellular Automata</a></h3>
+      <p class="description">Two graph constructions reveal how reversibility repeats as the number of cells in a finite automaton increases.</p>
+      <div class="paper-links"><a href="https://doi.org/10.1016/j.amc.2024.129151">Paper</a>
+      <details><summary>Authors</summary><p><strong>Chen Wang</strong>, Junchi Ma, Chao Wang, Defu Lin, Weilin Chen</p></details></div></div>
+    </article></div></section>
+<section id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Education &amp; experience</h2>
+<div class="timeline"><div><p class="date">Sep – Dec 2026</p><div><h3>LLM Algorithm Intern</h3><p class="place">Ant Group · Ant Health</p><p>Worked on LingSante-3.1-air-VL, aligning general-text evaluation settings, selecting training data, and tuning reinforcement-learning parameters.</p></div></div>
+<div><p class="date">2025 – 2029 <small>expected</small></p><div><h3>Ph.D. in Software Engineering</h3><p class="place">Nankai University · Zhongguancun Academy</p><p>Reinforcement learning for large-model post-training. Conducted training experiments on a cluster of 16 NVIDIA A100 80 GB GPUs.</p></div></div>
+<div><p class="date">2022 – 2025</p><div><h3>M.S. in Software Engineering</h3><p class="place">Nankai University</p><p>Theoretical computer science and computational complexity.</p></div></div>
+<div><p class="date">2018 – 2022</p><div><h3>Bachelor’s in Software Engineering</h3><p class="place">Nankai University</p></div></div></div></section></div></main>
+<footer class="wrap"><span>Chen Wang <span lang="zh-CN">王晨</span></span><a href="#about">Back to top</a></footer></body></html>
